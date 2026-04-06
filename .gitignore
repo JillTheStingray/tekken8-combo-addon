@@ -1,0 +1,19 @@
+build/
+_reshade_src/
+
+# VS files
+.vs/
+*.user
+*.suo
+*.sdf
+CMakeSettings.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Assets are user-provided (extracted from game paks)
+assets/input/*.png
+
+# Keep the folder itself
+!assets/input/.gitkeep
